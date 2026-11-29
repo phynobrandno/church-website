@@ -27,7 +27,7 @@ import ResetPassword from "./Pages/Admin/ResetPassword";
 import Dashboard from "./Pages/Admin/Dashboard";
 
 // Admin content management pages
-import AdminAbout from "./Pages/Admin/AdminAbout";
+import AdminAbout from "./Pages/Admin/Adminabout";
 import AdminEvents from "./Pages/Admin/AdminEvents";
 import AdminLive from "./Pages/Admin/AdminLive";
 import AdminMinistries from "./Pages/Admin/AdminMinistries";
