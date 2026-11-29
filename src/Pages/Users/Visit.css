@@ -1,0 +1,949 @@
+
+/* =========================================
+   VISIT PAGE — WHITE, GOLD & SUBTLE GREEN
+   File: src/Pages/Users/Visit.css
+========================================= */
+
+:root {
+  --visit-green: #174b35;
+  --visit-green-dark: #123a2a;
+  --visit-green-light: #eaf1ec;
+  --visit-gold: #bd914b;
+  --visit-gold-light: #e1bd7c;
+  --visit-white: #ffffff;
+  --visit-cream: #faf9f6;
+  --visit-text: #303b34;
+  --visit-muted: #747b75;
+  --visit-border: #e8e3d8;
+}
+
+/* PAGE */
+
+.visit-page {
+  width: 100%;
+  overflow: hidden;
+  background: var(--visit-white);
+  color: var(--visit-text);
+}
+
+.visit-page * {
+  box-sizing: border-box;
+}
+
+.visit-page img {
+  max-width: 100%;
+}
+
+.visit-page a {
+  text-decoration: none;
+}
+
+.visit-page button,
+.visit-page a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================
+   HERO — WHITE BACKGROUND
+========================================= */
+
+.visit-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 65px;
+  padding: 100px 7%;
+  background: #ffffff;
+  color: var(--visit-text);
+}
+
+.visit-hero-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image: radial-gradient(
+    circle,
+    var(--visit-gold) 1.3px,
+    transparent 1.3px
+  );
+  background-size: 28px 28px;
+}
+
+.visit-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.visit-hero h1,
+.visit-hero h2 {
+  color: var(--visit-green);
+}
+
+.visit-hero p {
+  color: var(--visit-muted);
+  line-height: 1.8;
+}
+
+.visit-eyebrow,
+.visit-section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+  color: var(--visit-gold);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.visit-eyebrow-line {
+  display: inline-block;
+  width: 38px;
+  height: 3px;
+  flex-shrink: 0;
+  background: var(--visit-gold);
+}
+
+.visit-hero-content h1 {
+  margin: 0 0 24px;
+  font-size: clamp(2.8rem, 5.5vw, 5.3rem);
+  font-weight: 800;
+  letter-spacing: -2.5px;
+  line-height: 1.04;
+}
+
+.visit-hero-content h1 em {
+  color: var(--visit-gold);
+  font-style: normal;
+}
+
+.visit-hero-content > p {
+  max-width: 540px;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.visit-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.visit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 13px 23px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.visit-button:hover {
+  transform: translateY(-2px);
+}
+
+.visit-button-gold {
+  border-color: var(--visit-gold);
+  background: var(--visit-gold);
+  color: #ffffff;
+}
+
+.visit-button-gold:hover {
+  border-color: var(--visit-green);
+  background: var(--visit-green);
+  color: #ffffff;
+}
+
+.visit-button-outline {
+  border-color: var(--visit-gold);
+  background: #ffffff;
+  color: var(--visit-green);
+}
+
+.visit-button-outline:hover {
+  border-color: var(--visit-gold);
+  background: #fbf5e9;
+  color: var(--visit-green);
+}
+
+.visit-button-light {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--visit-green);
+}
+
+.visit-button-light:hover {
+  border-color: var(--visit-gold-light);
+  background: var(--visit-cream);
+}
+
+.visit-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  color: var(--visit-muted);
+  font-size: 0.84rem;
+}
+
+.visit-hero-note svg {
+  color: var(--visit-gold);
+}
+
+/* HERO IMAGE */
+
+.visit-hero-visual {
+  position: relative;
+  min-width: 0;
+}
+
+.visit-image-frame {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  border: 5px solid var(--visit-gold);
+  border-radius: 8px;
+  background: var(--visit-cream);
+  box-shadow: 10px 10px 0 var(--visit-green-light);
+}
+
+.visit-image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  object-fit: cover;
+}
+
+.visit-image-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 48%,
+    rgba(18, 58, 42, 0.78) 100%
+  );
+}
+
+.visit-image-caption {
+  position: absolute;
+  right: 25px;
+  bottom: 25px;
+  left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #ffffff;
+}
+
+.visit-caption-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 2px solid var(--visit-gold-light);
+  border-radius: 50%;
+  color: var(--visit-gold-light);
+}
+
+.visit-image-caption strong,
+.visit-image-caption span {
+  display: block;
+}
+
+.visit-image-caption strong {
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.visit-image-caption span {
+  font-size: 0.83rem;
+  opacity: 0.9;
+}
+
+.visit-gold-decoration {
+  position: absolute;
+  z-index: -1;
+  width: 95px;
+  height: 95px;
+  border: 3px solid var(--visit-gold);
+  opacity: 0.65;
+}
+
+.visit-hero-visual .visit-gold-decoration {
+  top: -22px;
+  right: -22px;
+}
+
+.visit-floating-cross {
+  position: absolute;
+  top: 28px;
+  left: -24px;
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border: 2px solid var(--visit-gold);
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--visit-gold);
+  box-shadow: 0 8px 25px rgba(30, 40, 32, 0.08);
+}
+
+/* =========================================
+   WELCOME — WHITE
+========================================= */
+
+.visit-welcome {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+  padding: 75px 9%;
+  background: #ffffff;
+  border-top: 1px solid var(--visit-border);
+}
+
+.visit-welcome-icon {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 2px solid var(--visit-gold);
+  border-radius: 50%;
+  background: var(--visit-cream);
+  color: var(--visit-green);
+}
+
+.visit-welcome-content {
+  max-width: 900px;
+}
+
+.visit-welcome-content h2 {
+  margin: 0 0 16px;
+  color: var(--visit-green);
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.2;
+}
+
+.visit-welcome-content p {
+  margin: 0 0 14px;
+  color: var(--visit-muted);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.visit-welcome-decoration {
+  position: absolute;
+  right: 7%;
+  bottom: 20px;
+  width: 65px;
+  height: 65px;
+  border-right: 3px solid var(--visit-gold);
+  border-bottom: 3px solid var(--visit-gold);
+  opacity: 0.55;
+}
+
+/* =========================================
+   WHAT TO EXPECT — SOFT CREAM
+========================================= */
+
+.visit-expect {
+  padding: 90px 7%;
+  background: var(--visit-cream);
+}
+
+.visit-section-heading {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.visit-section-heading .visit-section-eyebrow {
+  justify-content: center;
+}
+
+.visit-section-heading h2 {
+  margin: 0 0 16px;
+  color: var(--visit-green);
+  font-size: clamp(2.2rem, 4vw, 3.6rem);
+  line-height: 1.12;
+}
+
+.visit-section-heading h2 em {
+  color: var(--visit-gold);
+  font-style: normal;
+}
+
+.visit-section-heading > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: var(--visit-muted);
+  line-height: 1.8;
+}
+
+.visit-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.visit-highlight-card {
+  position: relative;
+  overflow: hidden;
+  padding: 30px;
+  border: 2px solid var(--visit-gold);
+  border-radius: 7px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(35, 53, 41, 0.04);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.visit-highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 32px rgba(35, 53, 41, 0.1);
+}
+
+.visit-highlight-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.visit-highlight-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--visit-green-light);
+  color: var(--visit-green);
+}
+
+.visit-highlight-number {
+  color: var(--visit-gold);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.visit-highlight-card h3 {
+  margin: 0 0 12px;
+  color: var(--visit-green);
+  font-size: 1.25rem;
+}
+
+.visit-highlight-card p {
+  margin: 0;
+  color: var(--visit-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.visit-card-line {
+  width: 48px;
+  height: 4px;
+  margin-top: 24px;
+  background: var(--visit-gold);
+}
+
+/* =========================================
+   VISIT STEPS — WHITE
+========================================= */
+
+.visit-steps-section {
+  padding: 90px 7%;
+  background: #ffffff;
+}
+
+.visit-steps-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 75px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.visit-steps-heading h2 {
+  margin: 0 0 20px;
+  color: var(--visit-green);
+  font-size: clamp(2.1rem, 4vw, 3.3rem);
+  line-height: 1.15;
+}
+
+.visit-steps-heading h2 em {
+  color: var(--visit-gold);
+  font-style: normal;
+}
+
+.visit-steps-heading > p {
+  margin: 0 0 25px;
+  color: var(--visit-muted);
+  line-height: 1.85;
+}
+
+.visit-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--visit-green);
+  font-weight: 800;
+  transition: color 0.2s ease;
+}
+
+.visit-text-link:hover {
+  color: var(--visit-gold);
+}
+
+.visit-steps-list {
+  display: grid;
+  gap: 0;
+}
+
+.visit-step {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--visit-border);
+}
+
+.visit-step:first-child {
+  padding-top: 0;
+}
+
+.visit-step-number {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 2px solid var(--visit-gold);
+  border-radius: 50%;
+  background: var(--visit-cream);
+  color: var(--visit-green);
+  font-weight: 800;
+}
+
+.visit-step h3 {
+  margin: 0 0 8px;
+  color: var(--visit-green);
+  font-size: 1.15rem;
+}
+
+.visit-step p {
+  margin: 0;
+  color: var(--visit-muted);
+  line-height: 1.8;
+}
+
+.visit-step-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--visit-green);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.visit-step-check svg {
+  color: var(--visit-gold);
+}
+
+/* =========================================
+   PLAN YOUR VISIT — WHITE WITH GREEN CARD
+========================================= */
+
+.visit-plan {
+  padding: 85px 7%;
+  background: var(--visit-cream);
+}
+
+.visit-plan-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 45px;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 55px;
+  border: 3px solid var(--visit-gold);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.visit-plan-content {
+  position: relative;
+  z-index: 2;
+}
+
+.visit-plan-content h2 {
+  margin: 0 0 18px;
+  color: var(--visit-green);
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.15;
+}
+
+.visit-plan-content h2 em {
+  color: var(--visit-gold);
+  font-style: normal;
+}
+
+.visit-plan-content p {
+  margin: 0;
+  color: var(--visit-muted);
+  line-height: 1.85;
+}
+
+.visit-plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.visit-plan-art {
+  position: relative;
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  overflow: hidden;
+  border: 2px solid var(--visit-gold);
+  border-radius: 8px;
+  background: var(--visit-green-light);
+  color: var(--visit-green);
+}
+
+.visit-plan-circle {
+  position: absolute;
+  border: 2px solid var(--visit-gold);
+  border-radius: 50%;
+}
+
+.visit-plan-circle-one {
+  width: 230px;
+  height: 230px;
+}
+
+.visit-plan-circle-two {
+  width: 175px;
+  height: 175px;
+}
+
+.visit-plan-church {
+  position: relative;
+  z-index: 1;
+  color: var(--visit-green);
+}
+
+.visit-plan-art-caption {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 2;
+  padding: 12px;
+  border: 1px solid var(--visit-gold);
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--visit-green);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* =========================================
+   CLOSING SECTION — SUBTLE GREEN
+========================================= */
+
+.visit-closing {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 75px 7%;
+  background: var(--visit-green);
+  color: #ffffff;
+  text-align: center;
+}
+
+.visit-closing-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image: radial-gradient(
+    circle,
+    #ffffff 1px,
+    transparent 1px
+  );
+  background-size: 25px 25px;
+}
+
+.visit-closing-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.visit-closing-content h2 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 1.15;
+}
+
+.visit-closing-content h2 em {
+  color: var(--visit-gold-light);
+  font-style: normal;
+}
+
+.visit-closing-content p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.8;
+}
+
+.visit-closing-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 27px;
+  padding: 14px 24px;
+  border: 2px solid var(--visit-gold-light);
+  border-radius: 4px;
+  background: var(--visit-gold);
+  color: #ffffff;
+  font-weight: 800;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.visit-closing-link:hover {
+  background: #ffffff;
+  color: var(--visit-green);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .visit-hero {
+    gap: 40px;
+    padding: 80px 5%;
+  }
+
+  .visit-hero-content h1 {
+    font-size: clamp(2.5rem, 5.5vw, 4rem);
+  }
+
+  .visit-image-frame,
+  .visit-image-frame img {
+    min-height: 360px;
+  }
+
+  .visit-highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visit-steps-inner {
+    gap: 45px;
+  }
+
+  .visit-plan-card {
+    padding: 38px;
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .visit-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 42px;
+    padding: 62px 6% 75px;
+  }
+
+  .visit-hero-content h1 {
+    font-size: clamp(2.5rem, 11vw, 4rem);
+    letter-spacing: -1.5px;
+  }
+
+  .visit-hero-content > p {
+    font-size: 0.98rem;
+  }
+
+  .visit-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .visit-button {
+    width: 100%;
+  }
+
+  .visit-hero-note {
+    align-items: flex-start;
+    line-height: 1.6;
+  }
+
+  .visit-image-frame {
+    border-width: 4px;
+    box-shadow: 7px 7px 0 var(--visit-green-light);
+  }
+
+  .visit-image-frame,
+  .visit-image-frame img {
+    min-height: 300px;
+  }
+
+  .visit-hero-visual .visit-gold-decoration {
+    top: -12px;
+    right: -10px;
+    width: 65px;
+    height: 65px;
+  }
+
+  .visit-floating-cross {
+    top: 15px;
+    left: -10px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .visit-welcome {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 55px 6%;
+  }
+
+  .visit-welcome-decoration {
+    right: 6%;
+    width: 40px;
+    height: 40px;
+  }
+
+  .visit-expect,
+  .visit-steps-section,
+  .visit-plan {
+    padding: 65px 6%;
+  }
+
+  .visit-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .visit-highlights-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .visit-highlight-card {
+    padding: 25px;
+  }
+
+  .visit-steps-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .visit-step {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .visit-step-number {
+    width: 42px;
+    height: 42px;
+  }
+
+  .visit-plan-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    padding: 25px;
+  }
+
+  .visit-plan-actions {
+    flex-direction: column;
+  }
+
+  .visit-plan-art {
+    min-height: 230px;
+  }
+
+  .visit-closing {
+    padding: 60px 6%;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .visit-hero-content h1 {
+    font-size: 2.35rem;
+  }
+
+  .visit-eyebrow,
+  .visit-section-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+  }
+
+  .visit-image-frame,
+  .visit-image-frame img {
+    min-height: 250px;
+  }
+
+  .visit-plan-card {
+    padding: 20px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .visit-page *,
+  .visit-page *::before,
+  .visit-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

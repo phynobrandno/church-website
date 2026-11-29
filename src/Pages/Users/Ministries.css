@@ -1,0 +1,2584 @@
+/* ==========================================
+   GRACE LOVE INTERNATIONAL MINISTRIES
+   MINISTRIES PAGE — GREEN, GOLD & CREAM
+   PROFESSIONAL 3D LEADERSHIP DESIGN
+========================================== */
+
+.ministries-page {
+  --ministry-green: #174b35;
+  --ministry-dark: #0b211a;
+  --ministry-gold: #bd914b;
+  --ministry-gold-light: #d6b779;
+  --ministry-cream: #faf9f6;
+  --ministry-text: #172b24;
+  --ministry-muted: #647067;
+  --ministry-white: #ffffff;
+
+  overflow: hidden;
+  color: var(--ministry-text);
+  background: var(--ministry-cream);
+}
+
+.ministries-page *,
+.ministries-page *::before,
+.ministries-page *::after {
+  box-sizing: border-box;
+}
+
+.ministries-container {
+  width: min(1200px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.ministries-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 390px;
+  padding: 65px 0;
+  isolation: isolate;
+  color: var(--ministry-white);
+  background-image: url("https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=2000&q=90");
+  background-size: cover;
+  background-position: center 48%;
+}
+
+.ministries-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(23, 75, 53, 0.96) 0%,
+    rgba(23, 75, 53, 0.84) 48%,
+    rgba(23, 75, 53, 0.42) 100%
+  );
+}
+
+.ministries-hero-content {
+  position: relative;
+  animation: ministriesFadeIn 0.7s ease both;
+}
+
+.ministries-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+  color: var(--ministry-gold-light);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  line-height: 1.6;
+}
+
+.ministries-eyebrow > span {
+  display: inline-block;
+  width: 35px;
+  height: 2px;
+  flex-shrink: 0;
+  background: var(--ministry-gold);
+}
+
+.ministries-hero h1 {
+  max-width: 680px;
+  margin: 0 0 19px;
+  color: var(--ministry-white);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(43px, 5.3vw, 66px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+.ministries-hero h1 em {
+  color: var(--ministry-gold-light);
+  font-weight: 400;
+}
+
+.ministries-hero-content > p {
+  max-width: 490px;
+  margin: 0 0 27px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.ministries-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 47px;
+  padding: 13px 21px;
+  border: 1px solid var(--ministry-gold);
+  border-radius: 4px;
+  background: var(--ministry-gold);
+  color: var(--ministry-white);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.ministries-hero-button:hover {
+  transform: translateY(-3px);
+  border-color: var(--ministry-gold-light);
+  background: var(--ministry-green);
+  box-shadow: 0 8px 20px rgba(23, 75, 53, 0.22);
+}
+
+/* ==========================================
+   DISCOVER MINISTRIES
+========================================== */
+
+.ministries-discover {
+  padding: 58px 0 65px;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(189, 145, 75, 0.08),
+      transparent 28%
+    ),
+    var(--ministry-cream);
+}
+
+.ministries-section-heading {
+  max-width: 720px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.ministries-eyebrow.centered {
+  justify-content: center;
+  color: var(--ministry-green);
+}
+
+.ministries-section-heading h2 {
+  margin: 0 0 13px;
+  color: var(--ministry-green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 4vw, 45px);
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.ministries-section-heading > p {
+  max-width: 610px;
+  margin: 0 auto;
+  color: var(--ministry-muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* ==========================================
+   MINISTRY GRID
+========================================== */
+
+.ministries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+
+.ministry-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6e4dc;
+  border-radius: 8px;
+  background: var(--ministry-white);
+  box-shadow: 0 5px 18px rgba(23, 75, 53, 0.055);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.ministry-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(189, 145, 75, 0.65);
+  box-shadow: 0 15px 32px rgba(23, 75, 53, 0.12);
+}
+
+.ministry-card-image {
+  position: relative;
+  height: 165px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #e9eee7;
+}
+
+.ministry-card-image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.ministry-card:hover .ministry-card-image > img {
+  transform: scale(1.05);
+}
+
+.ministry-card-category {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 6px 9px;
+  border: 1px solid rgba(214, 183, 121, 0.75);
+  border-radius: 3px;
+  background: rgba(23, 75, 53, 0.94);
+  color: var(--ministry-gold-light);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.ministry-card-icon {
+  position: absolute;
+  bottom: -23px;
+  left: 17px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 3px solid var(--ministry-white);
+  border-radius: 50%;
+  color: var(--ministry-white);
+  box-shadow: 0 4px 12px rgba(23, 75, 53, 0.15);
+}
+
+.ministry-card-icon.gold {
+  background: var(--ministry-gold);
+}
+
+.ministry-card-icon.green {
+  background: var(--ministry-green);
+}
+
+.ministry-card-icon.cream {
+  border-color: var(--ministry-gold-light);
+  background: var(--ministry-cream);
+  color: var(--ministry-green);
+}
+
+.ministry-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 190px;
+  padding: 33px 18px 19px;
+}
+
+.ministry-card-content h3 {
+  margin: 0 0 10px;
+  color: var(--ministry-green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ministry-card-content > p {
+  flex: 1;
+  margin: 0 0 17px;
+  color: var(--ministry-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.ministry-learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding: 5px 0;
+  color: var(--ministry-gold);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.ministry-learn-more:hover {
+  gap: 12px;
+  color: var(--ministry-green);
+}
+
+.ministry-learn-more:focus-visible {
+  outline: 2px solid var(--ministry-gold);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   LEADERSHIP INTRODUCTION
+========================================== */
+
+.ministries-leadership {
+  padding: 75px 0;
+  background: #f8f6ef;
+}
+
+.ministries-leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 950px;
+  margin: 38px auto 0;
+}
+
+
+/* ==========================================
+   MENTOR & OVERSEER — MAIN PAGE CARDS
+   SNOW GLASS / ICE BLUE / LAYERED 3D
+   BEFORE CLICKING
+========================================== */
+
+/* Main clickable leadership containers */
+.ministries-leadership-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: visible;
+
+  padding: 20px;
+  border: 1px solid #e1ebf4;
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f8fbfe 60%,
+    #edf6fc 100%
+  );
+
+  box-shadow:
+    0 15px 35px rgba(42, 67, 91, 0.09),
+    0 3px 8px rgba(42, 67, 91, 0.04),
+    inset 0 1px 0 #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Offset ice-blue layer behind the card */
+.ministries-leadership-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  top: 12px;
+  right: -9px;
+  bottom: -9px;
+  left: 12px;
+
+  border: 1px solid #dcebf7;
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    #eaf5fd 0%,
+    #dcecf8 100%
+  );
+
+  pointer-events: none;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+/* Small floating frost detail */
+.ministries-leadership-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  top: -7px;
+  left: 24px;
+
+  width: 72px;
+  height: 15px;
+
+  border: 1px solid #e2edf6;
+  border-radius: 12px 12px 0 0;
+
+  background: #f5faff;
+  pointer-events: none;
+}
+
+/* Hover: raise the complete container */
+.ministries-leadership-card:hover {
+  transform: translateY(-7px);
+  border-color: #cbdfee;
+
+  box-shadow:
+    0 25px 50px rgba(42, 67, 91, 0.14),
+    0 7px 18px rgba(42, 67, 91, 0.06),
+    inset 0 1px 0 #ffffff;
+}
+
+.ministries-leadership-card:hover::before {
+  transform: translate(3px, 3px);
+
+  background: linear-gradient(
+    145deg,
+    #e2f1fc 0%,
+    #d3e7f7 100%
+  );
+}
+
+/* Keep the card content above decorative layers */
+.ministries-leadership-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Portrait treatment */
+.ministries-leadership-card img {
+  display: block;
+  max-width: 100%;
+
+  border: 4px solid #ffffff;
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 24px rgba(42, 67, 91, 0.13),
+    0 2px 6px rgba(42, 67, 91, 0.05);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.ministries-leadership-card:hover img {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 15px 30px rgba(42, 67, 91, 0.17),
+    0 4px 9px rgba(42, 67, 91, 0.06);
+}
+
+/* Mentor and Overseer headings */
+.ministries-leadership-card h2,
+.ministries-leadership-card h3,
+.ministries-leadership-card h4 {
+  color: #263d52;
+  letter-spacing: -0.025em;
+}
+
+/* Descriptive text */
+.ministries-leadership-card p {
+  color: #718398;
+  line-height: 1.8;
+}
+
+/* Ice-blue accent instead of gold */
+.ministries-leadership-card .leadership-accent,
+.ministries-leadership-card .leadership-line {
+  background-color: #9dc6e6;
+}
+
+/* Links and buttons inside the cards */
+.ministries-leadership-card a {
+  color: #426b8d;
+  text-decoration-color: #c5dced;
+  text-underline-offset: 4px;
+}
+
+.ministries-leadership-card a:hover {
+  color: #233f59;
+}
+
+/* Keyboard accessibility */
+.ministries-leadership-card:focus-visible {
+  outline: 3px solid #9dc6e6;
+  outline-offset: 5px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 768px) {
+  .ministries-leadership-card {
+    padding: 16px;
+    border-radius: 21px;
+  }
+
+  .ministries-leadership-card::before {
+    top: 9px;
+    right: -7px;
+    bottom: -7px;
+    left: 9px;
+    border-radius: 21px;
+  }
+
+  .ministries-leadership-card img {
+    border-radius: 15px;
+  }
+
+  .ministries-leadership-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .ministries-leadership-card {
+    padding: 14px;
+    border-radius: 19px;
+  }
+
+  .ministries-leadership-card::before {
+    top: 8px;
+    right: -5px;
+    bottom: -6px;
+    left: 8px;
+    border-radius: 19px;
+  }
+
+  .ministries-leadership-card::after {
+    left: 18px;
+    width: 58px;
+  }
+
+  .ministries-leadership-card img {
+    border-width: 3px;
+    border-radius: 14px;
+  }
+
+  .ministries-leadership-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .ministries-leadership-card,
+  .ministries-leadership-card::before,
+  .ministries-leadership-card img {
+    transition: none;
+  }
+
+  .ministries-leadership-card:hover,
+  .ministries-leadership-card:hover img {
+    transform: none;
+  }
+}
+
+.ministries-leadership-card::before {
+  position: absolute;
+  z-index: -1;
+  top: -60%;
+  left: -70%;
+  width: 65%;
+  height: 220%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+  content: "";
+  pointer-events: none;
+  transform: rotate(25deg);
+  transition: left 0.65s ease;
+}
+
+.ministries-leadership-card:hover {
+  transform: perspective(1000px) translateY(-7px) rotateX(2deg);
+  border-color: #98702f;
+  background: linear-gradient(
+    135deg,
+    #ebd391 0%,
+    #dfbd70 42%,
+    #c99b4d 100%
+  );
+  box-shadow:
+    0 24px 42px rgba(91, 67, 27, 0.23),
+    0 0 20px rgba(189, 145, 75, 0.13),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.ministries-leadership-card:hover::before {
+  left: 130%;
+}
+
+.ministries-leadership-card:focus-visible {
+  outline: 3px solid var(--ministry-green);
+  outline-offset: 4px;
+}
+
+.ministries-leadership-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 17px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.45),
+    rgba(255, 255, 255, 0.12)
+  );
+  color: #173d2c;
+  box-shadow:
+    0 7px 14px rgba(111, 76, 25, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transform: translateZ(18px);
+}
+
+.ministries-leadership-card h3 {
+  margin: 0 0 12px;
+  color: #173d2c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  transform: translateZ(12px);
+}
+
+.ministries-leadership-card p {
+  max-width: 390px;
+  margin: 0;
+  color: #263b2f;
+  font-size: 14px;
+  line-height: 1.8;
+  transform: translateZ(8px);
+}
+
+.leadership-card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #153c2b;
+  font-size: 12px;
+  font-weight: 800;
+  transform: translateZ(15px);
+}
+
+/* ==========================================
+   LEADER INFORMATION INSIDE MINISTRY CARDS
+========================================== */
+
+.ministry-leadership {
+  display: grid;
+  gap: 0;
+  margin-top: 22px;
+  padding: 5px 0;
+  border-top: 1px solid #e9e5d9;
+  border-bottom: 1px solid #e9e5d9;
+}
+
+.ministry-leader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 13px 0;
+}
+
+.ministry-leader + .ministry-leader {
+  border-top: 1px solid #efede6;
+}
+
+.ministry-leader-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #f8f1dd;
+  color: #a7802d;
+}
+
+.ministry-leader-icon.overseer {
+  background: #eaf2eb;
+  color: #1d6244;
+}
+
+.ministry-leader > div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ministry-leader-label {
+  color: #64502c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.15px;
+}
+
+.ministry-leader strong {
+  overflow-wrap: anywhere;
+  color: #173d2c;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   CLICKABLE MINISTRY CARDS
+========================================== */
+
+.ministry-card-interactive {
+  overflow: hidden;
+}
+
+.ministry-card-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ministry-card-open:focus-visible {
+  outline: 3px solid #bd9745;
+  outline-offset: -3px;
+  border-radius: 12px;
+}
+
+.ministry-card-open .ministry-card-image img {
+  transition: transform 0.45s ease;
+}
+
+.ministry-card-open:hover .ministry-card-image img {
+  transform: scale(1.055);
+}
+
+.ministry-card-discover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #e8e3d6;
+  color: #a47c2c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.35px;
+}
+
+.ministry-card-discover svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.ministry-card-open:hover .ministry-card-discover svg {
+  transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   LEGACY MINISTRY MODAL
+   PRESERVED FOR EXISTING JSX
+========================================== */
+
+.ministry-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+  background: rgba(8, 23, 16, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: ministryBackdropIn 0.2s ease;
+}
+
+.ministry-modal {
+  position: relative;
+  width: min(100%, 940px);
+  max-height: calc(100vh - 48px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 1px solid rgba(189, 151, 69, 0.4);
+  border-radius: 18px;
+  background: #fbfaf6;
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.35);
+  animation: ministryModalIn 0.25s ease;
+  overscroll-behavior: contain;
+}
+
+.ministry-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  background: rgba(12, 34, 23, 0.85);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ministry-modal-close:hover {
+  transform: rotate(90deg);
+  background: #b18b3b;
+}
+
+.ministry-modal-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 290px;
+  padding: 42px;
+  overflow: hidden;
+  background: #153c2b;
+}
+
+.ministry-modal-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ministry-modal-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 30, 19, 0.94) 0%,
+    rgba(8, 30, 19, 0.7) 60%,
+    rgba(8, 30, 19, 0.25) 100%
+  );
+}
+
+.ministry-modal-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.ministry-modal-eyebrow {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #e3c16f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+}
+
+.ministry-modal-hero-content h2 {
+  margin: 0 0 13px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 5vw, 45px);
+  line-height: 1.15;
+}
+
+.ministry-modal-hero-content p {
+  max-width: 580px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.ministry-modal-body {
+  padding: 38px;
+}
+
+.ministry-modal-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.ministry-modal-heading h3 {
+  margin: 13px 0 9px;
+  color: #173d2c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(24px, 3vw, 31px);
+}
+
+.ministry-modal-heading > p {
+  max-width: 520px;
+  margin: 0 auto;
+  color: #77776e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ministry-leaders-profiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.ministry-profile-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e9e2d2;
+  border-radius: 14px;
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ministry-profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(21, 60, 43, 0.1);
+}
+
+.ministry-profile-image {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  background: #e8e5d9;
+}
+
+.ministry-profile-image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  transition: transform 0.4s ease;
+}
+
+.ministry-profile-card:hover .ministry-profile-image > img {
+  transform: scale(1.04);
+}
+
+.ministry-profile-icon {
+  position: absolute;
+  right: 17px;
+  bottom: 15px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #b18b3b;
+  color: #fff;
+}
+
+.ministry-profile-card:nth-child(2) .ministry-profile-icon {
+  background: #1d6244;
+}
+
+.ministry-profile-content {
+  padding: 23px;
+}
+
+.ministry-profile-role {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #a47c2c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.ministry-profile-content h4 {
+  margin: 0 0 12px;
+  color: #173d2c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.ministry-profile-content > p,
+.ministry-profile-responsibility p {
+  color: #72736b;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.ministry-profile-content > p {
+  margin: 0;
+}
+
+.ministry-profile-responsibility {
+  margin-top: 20px;
+  padding: 15px;
+  border-left: 3px solid #b18b3b;
+  border-radius: 0 8px 8px 0;
+  background: #f8f6ef;
+}
+
+.ministry-profile-responsibility strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #1b4a34;
+  font-size: 12px;
+}
+
+.ministry-profile-responsibility p {
+  margin: 0;
+}
+
+.ministry-modal-footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+  padding: 21px;
+  border: 1px solid #e9e2d2;
+  border-radius: 12px;
+  background: #f4f1e7;
+}
+
+.ministry-modal-footer-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #e7ddc2;
+  color: #896820;
+}
+
+.ministry-modal-footer > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.ministry-modal-footer strong {
+  color: #173d2c;
+  font-size: 13px;
+}
+
+.ministry-modal-footer p {
+  margin: 5px 0 0;
+  color: #77776e;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.ministry-modal-visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border-radius: 7px;
+  background: #173d2c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.ministry-modal-visit:hover {
+  background: #a47c2c;
+}
+
+/* ==========================================
+   CALL TO ACTION
+========================================== */
+
+.ministries-cta {
+  position: relative;
+  isolation: isolate;
+  padding: 55px 0;
+  color: var(--ministry-white);
+  background-image: url("https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center 48%;
+}
+
+.ministries-cta-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(23, 75, 53, 0.97),
+    rgba(23, 75, 53, 0.82)
+  );
+}
+
+.ministries-cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+}
+
+.ministries-cta-text {
+  max-width: 680px;
+}
+
+.ministries-cta-text .ministries-eyebrow {
+  margin-bottom: 10px;
+}
+
+.ministries-cta-text h2 {
+  margin: 0 0 12px;
+  color: var(--ministry-white);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3.5vw, 42px);
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.ministries-cta-text > p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ministries-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 165px;
+  min-height: 47px;
+  flex-shrink: 0;
+  padding: 13px 21px;
+  border: 1px solid var(--ministry-gold);
+  border-radius: 28px;
+  background: var(--ministry-gold);
+  color: var(--ministry-white);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.ministries-cta-button:hover {
+  transform: translateY(-3px);
+  background: var(--ministry-green);
+  box-shadow: 0 8px 20px rgba(23, 75, 53, 0.25);
+}
+
+.ministries-cta-button:focus-visible {
+  outline: 3px solid var(--ministry-gold-light);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   3D LEADERSHIP POPUP
+   MATCHES leadership-details-* JSX CLASSES
+========================================== */
+
+.leadership-details-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+  background: rgba(5, 20, 13, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  animation: leadershipFadeIn 0.25s ease both;
+}
+
+.leadership-details-panel {
+  position: relative;
+  width: min(100%, 1000px);
+  max-height: calc(100vh - 48px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(25px, 4vw, 42px);
+  border: 1px solid rgba(189, 145, 75, 0.75);
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at 95% 0%,
+      rgba(214, 183, 121, 0.24),
+      transparent 34%
+    ),
+    linear-gradient(145deg, #fffefb 0%, #faf9f6 52%, #f1ecdf 100%);
+  box-shadow:
+    0 35px 100px rgba(0, 0, 0, 0.42),
+    0 0 35px rgba(189, 145, 75, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transform-style: preserve-3d;
+  animation: leadershipSlideIn 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ministry-gold) #eee8da;
+}
+
+.leadership-details-panel::-webkit-scrollbar {
+  width: 7px;
+}
+
+.leadership-details-panel::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background: #eee8da;
+}
+
+.leadership-details-panel::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--ministry-gold);
+}
+
+.leadership-details-panel > .ministries-eyebrow {
+  justify-content: center;
+  padding: 0 45px;
+  color: var(--ministry-green);
+  text-align: center;
+}
+
+.leadership-details-panel > h2 {
+  margin: 18px 0 12px;
+  color: var(--ministry-green);
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.leadership-details-intro {
+  max-width: 650px;
+  margin: 0 auto 34px;
+  color: var(--ministry-muted);
+  font-size: 13px;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.leadership-details-intro::after {
+  display: block;
+  width: 68px;
+  height: 3px;
+  margin: 20px auto 0;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--ministry-gold),
+    transparent
+  );
+  content: "";
+}
+
+/* ==========================================
+   POPUP CLOSE BUTTON
+========================================== */
+
+.leadership-details-close {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin: 0 0 0 auto;
+  border: 1px solid rgba(189, 145, 75, 0.65);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #1c5b40, #103522);
+  color: #fff;
+  cursor: pointer;
+  box-shadow:
+    0 6px 15px rgba(23, 75, 53, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  transition:
+    transform 0.3s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.leadership-details-close:hover {
+  transform: rotate(90deg) translateZ(5px);
+  background: linear-gradient(145deg, #d6b779, #bd914b);
+  box-shadow: 0 8px 20px rgba(135, 94, 28, 0.24);
+}
+
+.leadership-details-close:focus-visible {
+  outline: 3px solid var(--ministry-green);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   MENTOR & OVERSEER GRID
+========================================== */
+
+.leadership-people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 26px;
+  perspective: 1400px;
+}
+
+/* ==========================================
+   PROFESSIONAL 3D PROFILE CARDS
+========================================== */
+
+.leadership-person-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(189, 145, 75, 0.52);
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(214, 183, 121, 0.2),
+      transparent 38%
+    ),
+    linear-gradient(145deg, #fffefa 0%, #ffffff 48%, #f5f0e4 100%);
+  box-shadow:
+    0 18px 32px rgba(23, 75, 53, 0.11),
+    0 5px 12px rgba(23, 75, 53, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transform: perspective(1100px) rotateX(0deg) translateY(0);
+  transform-style: preserve-3d;
+  transition:
+    transform 0.4s ease,
+    border-color 0.35s ease,
+    box-shadow 0.4s ease;
+}
+
+.leadership-person-card::before {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #94702e 0%,
+    #f0d996 30%,
+    #bd914b 65%,
+    #f4dfa4 100%
+  );
+  content: "";
+}
+
+.leadership-person-card::after {
+  position: absolute;
+  z-index: 2;
+  top: -80%;
+  left: -90%;
+  width: 55%;
+  height: 260%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.32),
+    transparent
+  );
+  content: "";
+  pointer-events: none;
+  transform: rotate(25deg);
+  transition: left 0.7s ease;
+}
+
+.leadership-person-card:hover {
+  transform: perspective(1100px) translateY(-9px) rotateX(1.5deg);
+  border-color: #bd914b;
+  box-shadow:
+    0 30px 55px rgba(23, 75, 53, 0.19),
+    0 12px 24px rgba(135, 94, 28, 0.1),
+    0 0 0 1px rgba(189, 145, 75, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.leadership-person-card:hover::after {
+  left: 140%;
+}
+
+/* ==========================================
+   PROFILE IMAGE
+========================================== */
+
+.leadership-person-card > img {
+  display: block;
+  width: 100%;
+  height: clamp(250px, 30vw, 340px);
+  object-fit: cover;
+  object-position: center 35%;
+  border-bottom: 3px solid var(--ministry-gold);
+  background: #e9e2d2;
+  transition:
+    transform 0.5s ease,
+    filter 0.5s ease;
+}
+
+.leadership-person-card:hover > img {
+  filter: saturate(1.06) contrast(1.03);
+}
+
+/* ==========================================
+   PROFILE CONTENT
+========================================== */
+
+.leadership-person-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(20px, 2.5vw, 27px);
+  transform: translateZ(12px);
+}
+
+.leadership-person-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 7px 11px;
+  border: 1px solid rgba(189, 145, 75, 0.36);
+  border-radius: 30px;
+  background: linear-gradient(135deg, #fbf3df, #f1e3c0);
+  color: #856321;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.25px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.leadership-person-category::before {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--ministry-gold);
+  box-shadow: 0 0 8px rgba(189, 145, 75, 0.35);
+  content: "";
+}
+
+.leadership-person-content h3 {
+  margin: 0 0 9px;
+  color: var(--ministry-green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(21px, 2.4vw, 27px);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+  overflow-wrap: anywhere;
+}
+
+.leadership-person-role {
+  display: block;
+  margin-bottom: 17px;
+  color: #a47c2c;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.7;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Support either direct paragraph or nested responsibility markup. */
+
+.leadership-person-content > p {
+  margin: 0;
+  color: var(--ministry-muted);
+  font-size: 13px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.leadership-person-responsibility {
+  width: 100%;
+  margin-top: 20px;
+  padding: 17px;
+  border: 1px solid rgba(189, 145, 75, 0.2);
+  border-left: 3px solid var(--ministry-gold);
+  border-radius: 0 10px 10px 0;
+  background: linear-gradient(135deg, #faf5e8, #f3eddd);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.leadership-person-responsibility strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ministry-green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.leadership-person-responsibility p {
+  margin: 0;
+  color: var(--ministry-muted);
+  font-size: 12px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   POPUP FOOTER
+========================================== */
+
+.leadership-details-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+  padding: 21px;
+  border: 1px solid rgba(189, 145, 75, 0.3);
+  border-radius: 12px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.75), transparent),
+    #f3eddd;
+  box-shadow:
+    0 8px 18px rgba(23, 75, 53, 0.045),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.leadership-details-footer > p {
+  margin: 0;
+  color: var(--ministry-green);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.leadership-details-visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  flex-shrink: 0;
+  padding: 12px 18px;
+  border: 1px solid #174b35;
+  border-radius: 6px;
+  background: linear-gradient(145deg, #1d6244, #103522);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  box-shadow:
+    0 7px 15px rgba(23, 75, 53, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.leadership-details-visit:hover {
+  transform: translateY(-3px);
+  border-color: #a77b35;
+  background: linear-gradient(145deg, #d6b779, #bd914b);
+  color: #173d2c;
+  box-shadow: 0 12px 22px rgba(135, 94, 28, 0.2);
+}
+
+.leadership-details-visit:focus-visible {
+  outline: 3px solid var(--ministry-green);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes ministriesFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ministryBackdropIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ministryModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes leadershipFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes leadershipSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.975);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media (max-width: 1050px) {
+  .ministries-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .ministry-card-image {
+    height: 155px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 760px) {
+  .ministries-container {
+    width: calc(100% - 40px);
+  }
+
+  .ministries-hero {
+    min-height: 365px;
+    padding: 52px 0;
+    background-position: 60% center;
+  }
+
+  .ministries-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(23, 75, 53, 0.96),
+      rgba(23, 75, 53, 0.76)
+    );
+  }
+
+  .ministries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .ministry-card-image {
+    height: 155px;
+  }
+
+  .ministry-card-content {
+    min-height: 190px;
+  }
+
+  .ministries-cta-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .ministries-cta {
+    padding: 43px 0;
+  }
+
+  .ministry-modal-backdrop {
+    padding: 14px;
+  }
+
+  .ministry-modal {
+    max-height: calc(100vh - 28px);
+    border-radius: 14px;
+  }
+
+  .ministry-modal-hero {
+    min-height: 260px;
+    padding: 30px 24px;
+  }
+
+  .ministry-modal-body {
+    padding: 27px 22px;
+  }
+
+  .ministry-leaders-profiles {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .ministry-profile-image {
+    height: 270px;
+  }
+
+  .ministry-modal-footer {
+    flex-wrap: wrap;
+  }
+
+  .ministry-modal-visit {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   LEADERSHIP POPUP — TABLET
+========================================== */
+
+@media (max-width: 700px) {
+  .leadership-details-backdrop {
+    align-items: flex-start;
+    padding: 14px;
+  }
+
+  .leadership-details-panel {
+    max-height: calc(100vh - 28px);
+    padding: 28px 22px;
+    border-radius: 17px;
+  }
+
+  .leadership-people-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .leadership-person-card > img {
+    height: clamp(270px, 58vw, 360px);
+  }
+
+  .leadership-person-content {
+    padding: 23px;
+  }
+
+  .leadership-details-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .leadership-details-footer > p {
+    text-align: center;
+  }
+
+  .leadership-details-visit {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .ministries-container {
+    width: calc(100% - 32px);
+  }
+
+  .ministries-hero {
+    min-height: 380px;
+    padding: 48px 0;
+    background-position: 64% center;
+  }
+
+  .ministries-hero-overlay {
+    background: rgba(23, 75, 53, 0.88);
+  }
+
+  .ministries-eyebrow {
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .ministries-eyebrow > span {
+    width: 25px;
+  }
+
+  .ministries-hero h1 {
+    font-size: clamp(38px, 10vw, 46px);
+    letter-spacing: -1px;
+  }
+
+  .ministries-hero-content > p {
+    font-size: 12.5px;
+    line-height: 1.85;
+  }
+
+  .ministries-hero-button {
+    min-height: 44px;
+    padding: 11px 16px;
+  }
+
+  .ministries-discover {
+    padding: 40px 0 45px;
+  }
+
+  .ministries-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .ministries-section-heading h2 {
+    font-size: 34px;
+  }
+
+  .ministries-section-heading > p {
+    font-size: 12px;
+  }
+
+  .ministries-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .ministry-card-image {
+    height: 195px;
+  }
+
+  .ministry-card-content {
+    min-height: 0;
+    padding: 32px 18px 19px;
+  }
+
+  .ministry-card-content h3 {
+    font-size: 18px;
+  }
+
+  .ministry-card-content > p {
+    font-size: 12px;
+  }
+
+  .ministries-leadership {
+    padding: 48px 0;
+  }
+
+  .ministries-leadership-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .ministries-leadership-card {
+    min-height: 200px;
+    padding: 24px 20px;
+  }
+
+  .ministry-leader {
+    gap: 10px;
+  }
+
+  .ministry-leader-label {
+    font-size: 8px;
+    letter-spacing: 0.9px;
+  }
+
+  .ministry-leader strong {
+    font-size: 12px;
+  }
+
+  .ministries-cta {
+    padding: 40px 0;
+  }
+
+  .ministries-cta-text h2 {
+    font-size: 32px;
+  }
+
+  .ministries-cta-text > p {
+    font-size: 12px;
+  }
+
+  /* Leadership popup mobile sizing */
+
+  .leadership-details-backdrop {
+    padding: 10px;
+  }
+
+  .leadership-details-panel {
+    width: 100%;
+    max-height: calc(100dvh - 20px);
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  .leadership-details-panel > .ministries-eyebrow {
+    padding-right: 35px;
+    padding-left: 35px;
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .leadership-details-panel > h2 {
+    margin-top: 14px;
+    font-size: clamp(25px, 7vw, 32px);
+  }
+
+  .leadership-details-intro {
+    margin-bottom: 24px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .leadership-details-close {
+    width: 38px;
+    height: 38px;
+  }
+
+  .leadership-people-grid {
+    gap: 20px;
+  }
+
+  .leadership-person-card {
+    border-radius: 14px;
+  }
+
+  .leadership-person-card > img {
+    height: clamp(240px, 72vw, 330px);
+  }
+
+  .leadership-person-content {
+    padding: 20px;
+  }
+
+  .leadership-person-category {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .leadership-person-content h3 {
+    font-size: 23px;
+  }
+
+  .leadership-person-role {
+    font-size: 10px;
+  }
+
+  .leadership-person-content > p {
+    font-size: 12px;
+  }
+
+  .leadership-person-responsibility {
+    padding: 14px;
+  }
+
+  .leadership-person-responsibility p {
+    font-size: 11px;
+  }
+
+  .leadership-details-footer {
+    gap: 14px;
+    margin-top: 22px;
+    padding: 16px;
+  }
+
+  .leadership-details-footer > p {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+  .ministry-modal-backdrop {
+    padding: 8px;
+  }
+
+  .ministry-modal {
+    max-height: calc(100vh - 16px);
+  }
+
+  .ministry-modal-hero {
+    min-height: 235px;
+    padding: 25px 18px;
+  }
+
+  .ministry-modal-close {
+    top: 10px;
+    right: 10px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .ministry-modal-body {
+    padding: 23px 15px;
+  }
+
+  .ministry-profile-image {
+    height: 225px;
+  }
+
+  .ministry-profile-content {
+    padding: 18px;
+  }
+
+  .ministry-profile-content h4 {
+    font-size: 21px;
+  }
+
+  .ministry-modal-footer {
+    padding: 15px;
+  }
+
+  .leadership-details-backdrop {
+    padding: 7px;
+  }
+
+  .leadership-details-panel {
+    max-height: calc(100dvh - 14px);
+    padding: 17px 12px;
+  }
+
+  .leadership-details-panel > h2 {
+    font-size: 24px;
+  }
+
+  .leadership-person-card > img {
+    height: 235px;
+  }
+
+  .leadership-person-content {
+    padding: 17px;
+  }
+
+  .leadership-person-content h3 {
+    font-size: 21px;
+  }
+
+  .leadership-details-footer {
+    padding: 13px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .ministries-page *,
+  .ministries-page *::before,
+  .ministries-page *::after,
+  .ministry-modal-backdrop,
+  .ministry-modal,
+  .ministry-profile-card,
+  .ministry-profile-image > img,
+  .ministry-card-open .ministry-card-image img,
+  .leadership-details-backdrop,
+  .leadership-details-panel,
+  .leadership-person-card,
+  .leadership-person-card::after,
+  .leadership-person-card > img,
+  .leadership-details-close,
+  .leadership-details-visit,
+  .ministries-leadership-card,
+  .ministries-leadership-card::before {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ministries-leadership-card:hover,
+  .leadership-person-card:hover,
+  .leadership-details-close:hover,
+  .leadership-details-visit:hover {
+    transform: none;
+  }
+}
+
+/* =========================================================
+   SNOW GLASS LEADERSHIP CARDS
+   Mentor & Overseer
+   Snow white + frost + ice blue — NO GOLD
+========================================================= */
+
+.leadership-details-backdrop {
+  background: rgba(19, 32, 46, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.leadership-details-panel {
+  position: relative;
+  width: min(1080px, calc(100% - 32px));
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: clamp(20px, 4vw, 42px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      circle at 5% 0%,
+      rgba(218, 237, 252, 0.8),
+      transparent 35%
+    ),
+    linear-gradient(145deg, #ffffff 0%, #f5f9fd 58%, #edf5fc 100%);
+  box-shadow:
+    0 35px 90px rgba(10, 28, 46, 0.24),
+    inset 0 1px 0 #ffffff;
+  color: #23374b;
+}
+
+.leadership-details-close {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-left: auto;
+  border: 1px solid #dce8f2;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #354b60;
+  box-shadow: 0 5px 16px rgba(40, 66, 91, 0.08);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.leadership-details-close:hover {
+  transform: rotate(90deg);
+  background: #eaf5ff;
+  box-shadow: 0 8px 22px rgba(67, 121, 165, 0.15);
+}
+
+.leadership-details-intro {
+  max-width: 720px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.leadership-details-intro h2,
+.leadership-details-intro h3 {
+  color: #243b50;
+  letter-spacing: -0.035em;
+}
+
+.leadership-details-intro p {
+  color: #718398;
+  line-height: 1.8;
+}
+
+/* GRID */
+
+.leadership-people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* =========================================================
+   NEW CARD: ASYMMETRICAL SNOW GLASS
+========================================================= */
+
+.leadership-person-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 14px;
+  overflow: hidden;
+  border: 1px solid #e1ebf4;
+  border-radius: 25px;
+  background:
+    linear-gradient(145deg, #ffffff 0%, #f8fbfe 65%, #eef6fc 100%);
+  box-shadow:
+    0 16px 38px rgba(47, 76, 104, 0.08),
+    0 3px 9px rgba(47, 76, 104, 0.035),
+    inset 0 1px 0 #ffffff;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* Offset background layer */
+
+.leadership-person-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 44%;
+  height: 175px;
+  border-radius: 0 24px 0 75px;
+  background: linear-gradient(145deg, #eaf5fd, #dcecf8);
+  opacity: 0.9;
+  transition:
+    height 0.35s ease,
+    width 0.35s ease;
+}
+
+/* Subtle floating glass accent */
+
+.leadership-person-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 18px;
+  left: 18px;
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.42);
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
+.leadership-person-card:hover {
+  transform: translateY(-7px);
+  border-color: #cbdfee;
+  box-shadow:
+    0 26px 55px rgba(47, 76, 104, 0.13),
+    0 8px 18px rgba(47, 76, 104, 0.06),
+    inset 0 1px 0 #ffffff;
+}
+
+.leadership-person-card:hover::before {
+  width: 52%;
+  height: 195px;
+}
+
+/* =========================================================
+   OFFSET PORTRAIT
+========================================================= */
+
+.leadership-person-card > img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 76%;
+  height: 250px;
+  margin: 0 auto 0 0;
+  object-fit: cover;
+  object-position: center top;
+  border: 5px solid #ffffff;
+  border-radius: 19px 19px 48px 19px;
+  background: #eaf3fa;
+  box-shadow:
+    0 14px 28px rgba(42, 67, 91, 0.14),
+    0 3px 8px rgba(42, 67, 91, 0.06);
+  transition:
+    transform 0.35s ease,
+    border-radius 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.leadership-person-card:hover > img {
+  transform: translate(3px, -3px);
+  border-radius: 19px 19px 38px 19px;
+  box-shadow:
+    0 19px 34px rgba(42, 67, 91, 0.17),
+    0 4px 10px rgba(42, 67, 91, 0.06);
+}
+
+/* =========================================================
+   FLOATING INFORMATION PANEL
+========================================================= */
+
+.leadership-person-content {
+  position: relative;
+  z-index: 2;
+  width: 91%;
+  margin: -32px 0 0 auto;
+  padding: 21px 19px 20px;
+  border: 1px solid rgba(221, 233, 243, 0.96);
+  border-radius: 19px 19px 10px 19px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow:
+    0 14px 30px rgba(39, 67, 94, 0.09),
+    0 3px 8px rgba(39, 67, 94, 0.035);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.leadership-person-card:hover .leadership-person-content {
+  transform: translateY(-3px);
+  box-shadow:
+    0 19px 35px rgba(39, 67, 94, 0.12),
+    0 4px 10px rgba(39, 67, 94, 0.04);
+}
+
+/* Small category label */
+
+.leadership-person-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: #6b849a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.leadership-person-category::before {
+  content: "";
+  display: inline-block;
+  width: 19px;
+  height: 2px;
+  border-radius: 3px;
+  background: #9dc6e6;
+}
+
+/* Mentor / Overseer name */
+
+.leadership-person-role {
+  margin: 0 0 9px;
+  color: #263d52;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+/* Description */
+
+.leadership-person-responsibility {
+  margin: 0;
+  color: #718398;
+  font-size: 13px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+/* Other paragraphs or text inside the content panel */
+
+.leadership-person-content p {
+  color: #718398;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   POPUP FOOTER
+========================================================= */
+
+.leadership-details-footer {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #e1eaf2;
+  color: #75879a;
+  text-align: center;
+}
+
+.leadership-details-visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 23px;
+  border: 1px solid #d6e7f5;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffffff, #edf6fd);
+  color: #304e68;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  box-shadow: 0 7px 18px rgba(48, 82, 112, 0.07);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.leadership-details-visit:hover {
+  transform: translateY(-2px);
+  background: #e4f2fc;
+  box-shadow: 0 11px 24px rgba(48, 82, 112, 0.12);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 760px) {
+  .leadership-details-panel {
+    width: calc(100% - 24px);
+    max-height: 92vh;
+    padding: 22px;
+    border-radius: 23px;
+  }
+
+  .leadership-people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .leadership-person-card {
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .leadership-person-card::before {
+    height: 145px;
+  }
+
+  .leadership-person-card > img {
+    width: 84%;
+    height: 200px;
+    border-width: 4px;
+    border-radius: 15px 15px 34px 15px;
+  }
+
+  .leadership-person-content {
+    width: 95%;
+    margin-top: -24px;
+    padding: 16px 13px;
+    border-radius: 15px 15px 9px 15px;
+  }
+
+  .leadership-person-role {
+    font-size: 20px;
+  }
+
+  .leadership-person-responsibility {
+    font-size: 12px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+  .leadership-details-panel {
+    width: calc(100% - 16px);
+    padding: 17px;
+    border-radius: 20px;
+  }
+
+  .leadership-people-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .leadership-person-card {
+    padding: 12px;
+    border-radius: 21px;
+  }
+
+  .leadership-person-card::before {
+    width: 48%;
+    height: 170px;
+  }
+
+  .leadership-person-card > img {
+    width: 78%;
+    height: 245px;
+  }
+
+  .leadership-person-content {
+    width: 91%;
+    margin-top: -29px;
+    padding: 19px 17px;
+  }
+
+  .leadership-person-role {
+    font-size: 23px;
+  }
+
+  .leadership-person-responsibility {
+    font-size: 13px;
+  }
+
+  .leadership-details-intro {
+    margin-bottom: 24px;
+  }
+
+  .leadership-details-footer {
+    margin-top: 24px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .leadership-person-card,
+  .leadership-person-card > img,
+  .leadership-person-content,
+  .leadership-details-close,
+  .leadership-details-visit {
+    transition: none;
+  }
+
+  .leadership-person-card:hover,
+  .leadership-person-card:hover > img,
+  .leadership-person-card:hover .leadership-person-content {
+    transform: none;
+  }
+}

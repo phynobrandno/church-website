@@ -1,0 +1,928 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+.church-live-page {
+  --live-purple: #5c2ab2;
+  --live-dark: #281441;
+  --live-gold: #e4c16d;
+  --live-pale: #f5f0fc;
+  --live-muted: #797087;
+
+  background: #fff;
+  color: var(--live-dark);
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+}
+
+.church-live-page *,
+.church-live-page *::before,
+.church-live-page *::after {
+  box-sizing: border-box;
+}
+
+.church-live-page button,
+.church-live-page input,
+.church-live-page textarea {
+  font-family: inherit;
+}
+
+.live-container {
+  width: min(1160px, calc(100% - 36px));
+  margin: 0 auto;
+}
+
+.live-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 82px 0;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, #7650ac55, transparent 35%),
+    linear-gradient(120deg, #21103f, #6037a4);
+}
+
+.live-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.live-eyebrow,
+.live-section-label {
+  color: #b99ae3;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.live-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--live-gold);
+}
+
+.live-hero h1 {
+  margin: 25px 0 18px;
+  font: 700 clamp(36px, 6vw, 65px) / 1.1 "Playfair Display", serif;
+}
+
+.live-hero h1 span,
+.live-closing-section h2 span {
+  color: var(--live-gold);
+}
+
+.live-hero p {
+  max-width: 620px;
+  color: #e3d9f0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.live-primary-button,
+.live-closing-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 19px;
+  border: 1px solid var(--live-gold);
+  border-radius: 8px;
+  background: var(--live-gold);
+  color: #281441;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.live-primary-button:hover,
+.live-closing-button:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+
+.live-hero-note {
+  margin-top: 28px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.live-hero-note span {
+  color: var(--live-gold);
+}
+
+.live-stream-section,
+.live-services-section {
+  padding: 62px 0;
+  background: #faf9fd;
+}
+
+.live-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.live-section-heading h2,
+.live-prayer-copy h2,
+.live-closing-section h2 {
+  margin: 10px 0;
+  font: 600 clamp(27px, 4vw, 38px) / 1.2 "Playfair Display", serif;
+}
+
+.live-section-heading p {
+  color: var(--live-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.live-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.live-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d74d5a;
+  box-shadow: 0 0 0 4px #d74d5a1c;
+}
+
+.live-stream-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.85fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.live-video-column {
+  min-width: 0;
+}
+
+.live-video-frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #e5dcef;
+  border-radius: 13px;
+  background: #170d2b;
+  box-shadow: 0 10px 28px #29124712;
+}
+
+.live-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.live-video-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 22px;
+  background:
+    radial-gradient(circle at 50% 10%, #63468b, transparent 60%),
+    linear-gradient(145deg, #27133e, #100a20);
+  color: white;
+  text-align: center;
+}
+
+.live-video-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 14px;
+  border: 1px solid #e4c16d77;
+  border-radius: 16px;
+  color: var(--live-gold);
+  background: #e4c16d13;
+}
+
+.live-placeholder-label {
+  color: var(--live-gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.live-video-placeholder h3 {
+  margin: 13px 0 6px;
+  font: 600 clamp(17px, 2.5vw, 25px) "Playfair Display", serif;
+}
+
+.live-video-placeholder p {
+  max-width: 360px;
+  color: #ded3ed;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.live-viewer-message {
+  max-width: 360px;
+  color: #c9b6e5;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.live-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 1;
+  padding: 6px 9px;
+  border-radius: 4px;
+  background: #e44857;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.live-video-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid #e9e0f2;
+}
+
+.live-video-caption-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: #eee6fa;
+  color: var(--live-purple);
+}
+
+.live-video-caption h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.live-video-caption p {
+  margin: 0;
+  color: #8a8196;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* VISITOR ACTIONS */
+
+.live-viewer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9e0f2;
+}
+
+.live-viewer-actions button,
+.live-viewer-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 9px 12px;
+  border: 1px solid #e4d9f1;
+  border-radius: 8px;
+  background: #fff;
+  color: #45216f;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.live-viewer-actions button:hover,
+.live-viewer-actions a:hover {
+  border-color: var(--live-purple);
+  background: #f1e9fb;
+}
+
+.live-viewer-actions button.is-liked {
+  border-color: #c7a4ed;
+  background: #eee3fb;
+  color: var(--live-purple);
+}
+
+.live-viewer-actions button span {
+  min-width: 15px;
+  color: #8a68b5;
+}
+
+.live-viewer-actions button:focus-visible,
+.live-viewer-actions a:focus-visible {
+  outline: 2px solid var(--live-purple);
+  outline-offset: 3px;
+}
+
+.live-community-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 17px;
+  padding: 17px;
+  border: 1px solid #e5d9f2;
+  border-radius: 11px;
+  background: #f5effc;
+  color: var(--live-purple);
+}
+
+.live-community-banner > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.live-community-banner h3 {
+  margin: 0 0 5px;
+  color: var(--live-dark);
+  font-size: 13px;
+}
+
+.live-community-banner p {
+  margin: 0;
+  color: var(--live-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.live-community-banner > a {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  background: white;
+  color: var(--live-purple);
+}
+
+.live-sidebar {
+  display: grid;
+  gap: 15px;
+  min-width: 0;
+}
+
+.live-sidebar-card {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #eae2f2;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 8px 22px #29124708;
+  scroll-margin-top: 24px;
+}
+
+.live-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--live-purple);
+}
+
+.live-card-heading h3 {
+  margin: 0;
+  color: var(--live-dark);
+  font-size: 17px;
+}
+
+.live-card-heading > span {
+  margin-left: auto;
+  color: #82758f;
+  font-size: 10px;
+}
+
+.live-chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 235px;
+  overflow-y: auto;
+  padding: 16px 2px;
+  scroll-behavior: smooth;
+}
+
+.live-chat-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+
+.live-avatar {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #7950b7;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.live-chat-message-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.live-chat-message-content strong {
+  font-size: 11px;
+}
+
+.live-chat-message-content p {
+  margin: 5px 0 0;
+  padding: 8px 10px;
+  overflow-wrap: anywhere;
+  border-radius: 3px 10px 10px;
+  background: #f0eafa;
+  color: #34234a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.live-empty-chat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: #8e819e;
+  text-align: center;
+}
+
+.live-empty-chat p {
+  max-width: 200px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.live-chat-form {
+  display: grid;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #eee8f5;
+}
+
+.live-chat-form input,
+.live-prayer-form input,
+.live-prayer-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #ded5eb;
+  border-radius: 7px;
+  background: white;
+  color: var(--live-dark);
+  font-size: 12px;
+  outline: none;
+}
+
+.live-chat-form input:focus,
+.live-prayer-form input:focus,
+.live-prayer-form textarea:focus {
+  border-color: var(--live-purple);
+  box-shadow: 0 0 0 3px #5c2ab214;
+}
+
+.live-chat-input-row {
+  display: flex;
+  gap: 7px;
+}
+
+.live-chat-input-row button {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 43px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--live-purple);
+  color: white;
+  cursor: pointer;
+}
+
+.live-chat-input-row button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.live-privacy-note {
+  display: block;
+  margin-top: 12px;
+  color: #877d91;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.live-card-icon {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: #eee6fa;
+  color: var(--live-purple);
+}
+
+.live-sidebar-card h3 {
+  margin: 10px 0;
+  font: 600 21px "Playfair Display", serif;
+}
+
+.live-sidebar-card > p {
+  color: var(--live-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.live-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 5px;
+  color: var(--live-purple);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.live-card-link:hover {
+  text-decoration: underline;
+}
+
+.live-prayer-card > small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 14px;
+  color: #877d91;
+  font-size: 10px;
+}
+
+/* SERVICE SCHEDULE */
+
+.live-services-section {
+  background: white;
+}
+
+.live-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 25px;
+}
+
+.live-service-card {
+  padding: 22px;
+  border: 1px solid #e6dcef;
+  border-radius: 12px;
+  background: #fdfbff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.live-service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px #2912470c;
+}
+
+.live-service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--live-purple);
+}
+
+.live-service-top span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.live-service-card h3 {
+  margin: 18px 0 10px;
+  font: 600 20px "Playfair Display", serif;
+}
+
+.live-service-card > p {
+  min-height: 60px;
+  color: var(--live-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.live-service-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--live-purple);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.live-service-disclaimer {
+  margin-top: 20px;
+  color: #877d91;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* PRAYER REQUEST FORM */
+
+.live-prayer-section {
+  padding: 70px 0;
+  background: var(--live-pale);
+}
+
+.live-prayer-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.live-prayer-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 22px;
+  border: 1px solid #e0c994;
+  border-radius: 14px;
+  background: white;
+  color: var(--live-purple);
+}
+
+.live-prayer-copy h2 {
+  margin: 15px 0;
+  font-size: clamp(32px, 4vw, 43px);
+}
+
+.live-prayer-copy > p {
+  color: var(--live-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.live-prayer-verse {
+  margin-top: 25px;
+  padding: 12px 0 12px 16px;
+  border-left: 3px solid var(--live-gold);
+  font: italic 15px/1.8 "Playfair Display", serif;
+}
+
+.live-prayer-verse span {
+  display: block;
+  margin-top: 9px;
+  font: 700 10px "DM Sans", sans-serif;
+  letter-spacing: 1px;
+}
+
+.live-prayer-form {
+  padding: 27px;
+  border: 1px solid #e5dcef;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 32px #29124708;
+}
+
+.live-prayer-form h3 {
+  margin: 0 0 7px;
+  font: 600 24px "Playfair Display", serif;
+}
+
+.live-prayer-form > p {
+  margin: 0 0 18px;
+  color: var(--live-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.live-prayer-form > label:not(.live-checkbox) {
+  display: block;
+  margin: 14px 0 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.live-prayer-form textarea {
+  min-height: 120px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.live-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 15px 0;
+  color: #554965;
+  font-size: 11px;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.live-checkbox input {
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  margin: 2px 0 0;
+  accent-color: var(--live-purple);
+}
+
+.live-notice {
+  padding: 11px;
+  border: 1px solid #e4d5f3;
+  border-radius: 7px;
+  background: #f4edfb;
+  color: #4c287e;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.live-prayer-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 13px;
+  padding: 13px;
+  border: 1px solid var(--live-purple);
+  border-radius: 8px;
+  background: var(--live-purple);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.live-prayer-submit:hover {
+  filter: brightness(1.12);
+}
+
+.live-prayer-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.live-prayer-form > small {
+  display: block;
+  margin-top: 12px;
+  color: #877d91;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+.live-closing-section {
+  padding: 60px 0;
+  background: linear-gradient(120deg, #24103e, #48257c);
+  color: white;
+  text-align: center;
+}
+
+.live-closing-section h2 {
+  margin: 15px 0;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.live-closing-section > .live-container > p {
+  color: #ded3ed;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.live-closing-button {
+  margin-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .live-stream-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .live-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .live-sidebar-card:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .live-prayer-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 620px) {
+  .live-container {
+    width: calc(100% - 28px);
+  }
+
+  .live-hero {
+    padding: 58px 0;
+  }
+
+  .live-hero h1 {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+
+  .live-hero p {
+    font-size: 13px;
+  }
+
+  .live-stream-section,
+  .live-services-section {
+    padding: 42px 0;
+  }
+
+  .live-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .live-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .live-sidebar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .live-sidebar-card:first-child {
+    grid-column: auto;
+  }
+
+  .live-viewer-actions {
+    gap: 8px;
+  }
+
+  .live-viewer-actions button,
+  .live-viewer-actions a {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  .live-video-caption h3 {
+    font-size: 12px;
+  }
+
+  .live-services-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .live-service-card > p {
+    min-height: 0;
+  }
+
+  .live-prayer-section {
+    padding: 45px 0;
+  }
+
+  .live-prayer-form {
+    padding: 19px;
+  }
+
+  .live-community-banner {
+    padding: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .church-live-page *,
+  .church-live-page *::before,
+  .church-live-page *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

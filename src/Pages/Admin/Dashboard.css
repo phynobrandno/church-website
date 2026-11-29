@@ -1,0 +1,212 @@
+/* ========================================
+   ADMIN DASHBOARD
+   GRACE LOVE INTERNATIONAL MINISTRIES
+======================================== */
+
+.admin-dashboard {
+  --admin-green: #064b3b;
+  --admin-deep-green: #032e24;
+  --admin-gold: #d5bb70;
+  --admin-white: #ffffff;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--admin-white);
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(213, 187, 112, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #032e24 0%,
+      #064b3b 48%,
+      #021f19 100%
+    );
+}
+
+.admin-dashboard-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 65px 35px 80px;
+}
+
+/* WELCOME SECTION */
+
+.admin-dashboard-welcome {
+  max-width: 750px;
+  margin-bottom: 45px;
+}
+
+.admin-dashboard-eyebrow {
+  margin: 0 0 14px;
+  color: var(--admin-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.admin-dashboard-welcome h1 {
+  margin: 0 0 18px;
+  color: var(--admin-white);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.admin-dashboard-description {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* DASHBOARD CARDS */
+
+.admin-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.admin-dashboard-card {
+  position: relative;
+  min-width: 0;
+  padding: 30px 26px;
+
+  border: 1px solid rgba(213, 187, 112, 0.3);
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.09),
+      rgba(255, 255, 255, 0.025)
+    ),
+    rgba(3, 46, 36, 0.75);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.admin-dashboard-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--admin-gold);
+
+  box-shadow:
+    0 22px 40px rgba(0, 0, 0, 0.22),
+    0 0 20px rgba(213, 187, 112, 0.06);
+}
+
+.admin-dashboard-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 23px;
+
+  border: 1px solid rgba(213, 187, 112, 0.45);
+  border-radius: 13px;
+
+  background: rgba(213, 187, 112, 0.1);
+  color: var(--admin-gold);
+  font-size: 27px;
+}
+
+.admin-dashboard-card h2 {
+  margin: 0 0 12px;
+  color: var(--admin-white);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.admin-dashboard-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+  .admin-dashboard-main {
+    padding: 50px 25px 60px;
+  }
+
+  .admin-dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .admin-dashboard-card {
+    padding: 25px 22px;
+  }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 580px) {
+  .admin-dashboard-main {
+    padding: 38px 18px 45px;
+  }
+
+  .admin-dashboard-welcome {
+    margin-bottom: 30px;
+  }
+
+  .admin-dashboard-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+  }
+
+  .admin-dashboard-welcome h1 {
+    font-size: 34px;
+  }
+
+  .admin-dashboard-description {
+    font-size: 13px;
+  }
+
+  .admin-dashboard-cards {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .admin-dashboard-card {
+    padding: 24px 22px;
+  }
+
+  .admin-dashboard-card h2 {
+    font-size: 20px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-dashboard-card {
+    transition: none;
+  }
+
+  .admin-dashboard-card:hover {
+    transform: none;
+  }
+}

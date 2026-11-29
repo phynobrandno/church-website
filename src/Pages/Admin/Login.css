@@ -1,0 +1,588 @@
+
+/* ========================================
+   GRACE LOVE INTERNATIONAL MINISTRIES
+   3D LOGIN PAGE
+   GREEN • WHITE • GOLD
+======================================== */
+
+.church-login-page {
+  --login-green: #064b3b;
+  --login-deep-green: #032e24;
+  --login-gold: #d5bb70;
+  --login-white: #ffffff;
+
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 24px 30px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 50% 5%,
+      rgba(213, 187, 112, 0.16),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #032e24 0%,
+      #064b3b 48%,
+      #021f19 100%
+    );
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--login-white);
+}
+
+/* BACKGROUND LIGHT EFFECTS */
+
+.login-background-glow {
+  position: absolute;
+  z-index: -1;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.login-glow-one {
+  top: -120px;
+  left: -100px;
+  background: rgba(213, 187, 112, 0.18);
+}
+
+.login-glow-two {
+  right: -100px;
+  bottom: -140px;
+  background: rgba(19, 133, 92, 0.3);
+}
+
+/* BACK TO WEBSITE */
+
+.login-back-home {
+  position: absolute;
+  top: 28px;
+  left: 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.login-back-home span {
+  color: var(--login-gold);
+  font-size: 20px;
+}
+
+.login-back-home:hover {
+  color: var(--login-gold);
+}
+
+/* LOGIN SCENE */
+
+.login-scene {
+  width: 100%;
+  max-width: 470px;
+  perspective: 1200px;
+}
+
+/* 3D LOGIN CARD */
+
+.login-card {
+  position: relative;
+  width: 100%;
+  padding: 38px 38px 30px;
+  overflow: hidden;
+  border: 1px solid rgba(213, 187, 112, 0.5);
+  border-radius: 22px;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.12),
+      rgba(255, 255, 255, 0.035) 45%,
+      rgba(0, 0, 0, 0.08)
+    ),
+    rgba(4, 58, 44, 0.92);
+  box-shadow:
+    0 35px 70px rgba(0, 0, 0, 0.35),
+    0 18px 30px rgba(0, 0, 0, 0.2),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2),
+    inset 0 -1px 1px rgba(213, 187, 112, 0.12);
+  transform: rotateX(2deg);
+  transform-style: preserve-3d;
+  animation: login-card-appear 0.8s ease both;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.login-card:hover {
+  transform: rotateX(0deg) translateY(-4px);
+  box-shadow:
+    0 42px 80px rgba(0, 0, 0, 0.4),
+    0 20px 35px rgba(0, 0, 0, 0.2),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
+}
+
+/* GOLD TOP EDGE */
+
+.login-card-top-line {
+  position: absolute;
+  top: 0;
+  left: 12%;
+  width: 76%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f3df9b,
+    var(--login-gold),
+    transparent
+  );
+  box-shadow: 0 0 16px rgba(213, 187, 112, 0.45);
+}
+
+/* LOGO */
+
+.login-logo-wrapper {
+  position: relative;
+  width: 126px;
+  height: 126px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateZ(24px);
+}
+
+.login-logo-halo {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(213, 187, 112, 0.2),
+    rgba(213, 187, 112, 0.04) 60%,
+    transparent 72%
+  );
+  filter: blur(4px);
+}
+
+.login-church-logo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.3));
+  animation: login-logo-float 4s ease-in-out infinite;
+}
+
+/* HEADING */
+
+.login-eyebrow {
+  margin: 0 0 12px;
+  color: var(--login-gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.login-heading {
+  margin: 0;
+  color: var(--login-white);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 5vw, 37px);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  letter-spacing: -0.5px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.login-description {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* GOLD DIVIDER */
+
+.login-gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0 26px;
+}
+
+.login-gold-divider > span:first-child,
+.login-gold-divider > span:last-child {
+  width: 65px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--login-gold)
+  );
+}
+
+.login-gold-divider > span:last-child {
+  transform: rotate(180deg);
+}
+
+.login-divider-diamond {
+  color: var(--login-gold);
+  font-size: 10px;
+}
+
+/* FORM */
+
+.church-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.church-login-form > label {
+  margin-top: 7px;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* INPUTS */
+
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 53px;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 10px;
+  background: rgba(2, 39, 29, 0.48);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.035);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.login-input-wrapper:focus-within {
+  border-color: var(--login-gold);
+  background: rgba(2, 39, 29, 0.7);
+  box-shadow:
+    0 0 0 3px rgba(213, 187, 112, 0.1),
+    inset 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+.login-input-icon {
+  flex-shrink: 0;
+  color: var(--login-gold);
+  font-size: 17px;
+}
+
+.login-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--login-white);
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.login-input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.login-input-wrapper input:focus {
+  outline: none;
+}
+
+/* SHOW PASSWORD */
+
+.login-password-toggle {
+  flex-shrink: 0;
+  padding: 6px 0 6px 6px;
+  border: 0;
+  background: transparent;
+  color: var(--login-gold);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-password-toggle:hover {
+  color: #f3df9b;
+}
+
+/* FORM OPTIONS */
+
+.login-form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 7px 0 10px;
+}
+
+.login-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.login-remember input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: var(--login-gold);
+  cursor: pointer;
+}
+
+.login-forgot-link {
+  color: var(--login-gold);
+  font-size: 11px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-forgot-link:hover {
+  color: #f3df9b;
+  text-decoration: underline;
+}
+
+/* SIGN IN BUTTON */
+
+.login-submit-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  gap: 12px;
+  margin-top: 4px;
+  padding: 0 18px;
+  border: 1px solid #f0d991;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    #f0d991 0%,
+    #d5bb70 48%,
+    #b9953f 100%
+  );
+  color: #064b3b;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  box-shadow:
+    0 7px 0 #8c702e,
+    0 12px 22px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.login-submit-button:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+  box-shadow:
+    0 9px 0 #8c702e,
+    0 16px 25px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.login-submit-button:active {
+  transform: translateY(5px);
+  box-shadow:
+    0 2px 0 #8c702e,
+    0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.login-button-arrow {
+  position: absolute;
+  right: 19px;
+  font-size: 19px;
+}
+
+/* SECURITY NOTE */
+
+.login-security-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 28px;
+  padding-top: 19px;
+  border-top: 1px solid rgba(213, 187, 112, 0.18);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.login-security-icon {
+  color: var(--login-gold);
+  font-size: 18px;
+}
+
+/* FOOTER */
+
+.login-footer {
+  margin: 24px 0 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* ANIMATIONS */
+
+@keyframes login-card-appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px) rotateX(5deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(2deg);
+  }
+}
+
+@keyframes login-logo-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* ACCESSIBILITY */
+
+.login-back-home:focus-visible,
+.login-forgot-link:focus-visible,
+.login-password-toggle:focus-visible,
+.login-submit-button:focus-visible {
+  outline: 2px solid var(--login-gold);
+  outline-offset: 4px;
+}
+
+/* RESPONSIVE TABLETS AND PHONES */
+
+@media (max-width: 600px) {
+  .church-login-page {
+    padding: 78px 18px 24px;
+  }
+
+  .login-back-home {
+    top: 24px;
+    left: 20px;
+  }
+
+  .login-card {
+    padding: 30px 24px 25px;
+    border-radius: 18px;
+  }
+
+  .login-logo-wrapper {
+    width: 108px;
+    height: 108px;
+    margin-bottom: 16px;
+  }
+
+  .login-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+  }
+
+  .login-description {
+    font-size: 12px;
+  }
+
+  .login-gold-divider {
+    margin: 20px 0 22px;
+  }
+
+  .login-security-note {
+    letter-spacing: 1.3px;
+  }
+}
+
+@media (max-width: 360px) {
+  .church-login-page {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .login-card {
+    padding: 27px 18px 23px;
+  }
+
+  .login-logo-wrapper {
+    width: 92px;
+    height: 92px;
+  }
+
+  .login-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .login-form-options {
+    align-items: flex-start;
+  }
+
+  .login-remember,
+  .login-forgot-link {
+    font-size: 10px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .login-card,
+  .login-church-logo,
+  .login-back-home,
+  .login-input-wrapper,
+  .login-password-toggle,
+  .login-forgot-link,
+  .login-submit-button {
+    animation: none;
+    transition: none;
+  }
+}
